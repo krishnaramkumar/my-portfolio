@@ -1,0 +1,1246 @@
+<!DOCTYPE html><html lang="en" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KRISHNARAMKUMAR. B — B.Com Computer Applications Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent-hover': '#16A34A',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#0A0A0A',
+        'light-surface-container': '#F8F8F8',
+        'light-on-surface-container': '#0A0A0A',
+        'light-surface-container-high': '#F2F2F2',
+        'light-on-surface-container-high': '#0A0A0A',
+        'light-on-surface-variant': '#4A4A4A',
+        'light-muted': '#6B6B6B',
+        'light-outline': '#E6E6E6',
+        'light-accent': '#16A34A',
+        'light-on-accent': '#002109',
+        'light-accent-container': '#EBF3E7',
+        'light-on-accent-container': '#003915',
+        'dark-surface': '#070707',
+        'dark-on-surface': '#FFFFFF',
+        'dark-surface-container': '#111111',
+        'dark-on-surface-container': '#FFFFFF',
+        'dark-surface-container-high': '#141414',
+        'dark-on-surface-container-high': '#FFFFFF',
+        'dark-on-surface-variant': '#D4D4D4',
+        'dark-muted': '#8E8E8E',
+        'dark-outline': '#252525',
+        'dark-accent': '#22C55E',
+        'dark-on-accent': '#070707',
+        'dark-accent-container': '#002109',
+        'dark-on-accent-container': '#4AE176',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'stat': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.7px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'stat-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '350ms',
+        'card-flip': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'card-flip': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-flip': 'cubic-bezier(0.4, 0, 0.2, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Subtle monochrome architectural grid texture */
+    .bg-grid-pattern {
+      background-size: 40px 40px;
+      background-image:
+        linear-gradient(to right, rgba(0, 0, 0, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+    }
+    html.dark .bg-grid-pattern {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+    }
+
+    /* Subtle emerald glow for status dot & portrait frame */
+    .emerald-dot-glow {
+      box-shadow: 0 0 10px rgba(34, 197, 94, 0.75);
+    }
+    .portrait-frame-glow {
+      box-shadow: 0 0 32px -8px rgba(34, 197, 94, 0.22);
+    }
+
+    /* Nav underline animation */
+    .nav-link {
+      position: relative;
+    }
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 1.5px;
+      background-color: #16A34A;
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 150ms ease-out;
+    }
+    html.dark .nav-link::after {
+      background-color: #22C55E;
+    }
+    .nav-link:hover::after,
+    .nav-link.is-active::after {
+      transform: scaleX(1);
+    }
+
+    /* 3D Flip Card */
+    .flip-perspective {
+      perspective: 1200px;
+    }
+    .flip-inner {
+      position: relative;
+      width: 100%;
+      min-height: 310px;
+      transform-style: preserve-3d;
+      transition: transform 500ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .flip-card.is-flipped .flip-inner {
+      transform: rotateY(180deg);
+    }
+    .flip-face {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .flip-back {
+      transform: rotateY(180deg);
+    }
+
+    /* Scroll reveal (visible by default for full-page & canvas rendering) */
+    .reveal {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 350ms cubic-bezier(0.2, 0, 0, 1), transform 350ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .flip-inner {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-[1024px] bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body bg-grid-pattern antialiased selection:bg-dark-accent selection:text-dark-on-accent overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- STICKY GLASSMORPHISM NAVBAR -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-light-surface/85 dark:bg-dark-surface/85 border-b border-light-outline dark:border-dark-outline">
+    <div class="max-w-6xl mx-auto px-page-margin md:px-gutter-xl h-16 flex items-center justify-between gap-gutter-md">
+      <!-- Left: Brand -->
+      <a href="#hero" class="inline-flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-accent rounded-sm">
+        <span class="w-2.5 h-2.5 rounded-full bg-light-accent dark:bg-dark-accent emerald-dot-glow shrink-0" aria-hidden="true"></span>
+        <span data-design-text-token="title-md" class="font-title text-title-md tracking-tight text-light-on-surface dark:text-dark-on-surface">KRISHNARAMKUMAR.</span>
+      </a>
+
+      <!-- Center: Desktop Nav -->
+      <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-lg">
+        <a href="#about" class="nav-link font-body text-body-sm font-medium text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">About</a>
+        <a href="#skills" class="nav-link font-body text-body-sm font-medium text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Skills</a>
+        <a href="#experience" class="nav-link font-body text-body-sm font-medium text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Experience</a>
+        <a href="#projects" class="nav-link font-body text-body-sm font-medium text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Projects</a>
+        <a href="#education" class="nav-link font-body text-body-sm font-medium text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Education</a>
+        <a href="#contact" class="nav-link font-body text-body-sm font-medium text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Contact</a>
+      </nav>
+
+      <!-- Right: Theme Toggle & Contact CTA & Mobile Menu Button -->
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <!-- COMPONENT: button-icon -->
+        <button id="theme-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle light or dark mode" class="inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface hover:border-light-accent dark:hover:border-dark-accent transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-accent">
+          <span id="theme-icon" class="material-symbols-outlined text-title-md">light_mode</span>
+        </button>
+
+        <!-- COMPONENT: button-primary -->
+        <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-2 rounded bg-light-accent dark:bg-dark-accent text-light-on-accent dark:text-dark-on-accent hover:bg-accent-hover transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-accent">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg">Contact</span>
+        </a>
+
+        <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface hover:border-light-accent dark:hover:border-dark-accent transition-colors duration-state-change">
+          <span id="mobile-menu-icon" class="material-symbols-outlined text-title-md">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" hidden class="md:hidden border-t border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface px-page-margin py-gutter-md">
+      <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-sm">
+        <a href="#about" class="mobile-nav-link py-2 font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-accent dark:hover:text-dark-accent">About</a>
+        <a href="#skills" class="mobile-nav-link py-2 font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-accent dark:hover:text-dark-accent">Skills</a>
+        <a href="#experience" class="mobile-nav-link py-2 font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-accent dark:hover:text-dark-accent">Experience</a>
+        <a href="#projects" class="mobile-nav-link py-2 font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-accent dark:hover:text-dark-accent">Projects</a>
+        <a href="#education" class="mobile-nav-link py-2 font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-accent dark:hover:text-dark-accent">Education</a>
+        <a href="#contact" class="mobile-nav-link py-2 font-body text-body-md font-semibold text-light-accent dark:text-dark-accent">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-page-margin md:px-gutter-xl">
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="py-section-sm md:py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+      <!-- Left Column -->
+      <div class="lg:col-span-7 flex flex-col items-start gap-gutter-lg">
+        <!-- Outlined Green Badge -->
+        <div data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm px-gutter-md py-1.5 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-accent dark:border-dark-accent text-light-accent dark:text-dark-accent">
+          <span class="w-2 h-2 rounded-full bg-light-accent dark:bg-dark-accent" aria-hidden="true"></span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase">OPEN TO OPPORTUNITIES</span>
+        </div>
+
+        <!-- Main Headline -->
+        <div class="flex flex-col gap-gutter-sm">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-headline-lg-mobile sm:text-display-lg-mobile md:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+            Hi, I&#39;m <span class="text-light-accent dark:text-dark-accent">KRISHNARAMKUMAR.</span>
+          </h1>
+
+          <!-- Animated Terminal-style Subtitle -->
+          <div class="flex items-center gap-gutter-sm font-title text-title-md md:text-title-lg text-light-on-surface-variant dark:text-dark-on-surface-variant min-h-[28px]">
+            <span class="text-light-accent dark:text-dark-accent font-bold select-none">_</span>
+            <span id="terminal-base" class="text-light-on-surface dark:text-dark-on-surface">B.Com Computer Applications Student</span>
+            <span class="text-light-muted dark:text-dark-muted hidden sm:inline">|</span>
+            <span id="terminal-rotator" class="text-light-accent dark:text-dark-accent hidden sm:inline">Aspiring Business Professional</span>
+            <span class="w-2 h-5 bg-light-accent dark:bg-dark-accent animate-pulse hidden sm:inline-block" aria-hidden="true"></span>
+          </div>
+          <!-- Mobile rotator fallback -->
+          <div class="sm:hidden flex items-center gap-gutter-xs font-title text-title-md text-light-accent dark:text-dark-accent">
+            <span id="terminal-rotator-mobile">Aspiring Business Professional</span>
+            <span class="w-2 h-4 bg-light-accent dark:bg-dark-accent animate-pulse" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <!-- Introduction -->
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty">
+          I&#39;m a motivated B.Com Computer Applications student with a foundation in business operations, accounting, computer applications and documentation. I enjoy learning new technologies, solving problems and developing practical skills to contribute to professional organisations.
+        </p>
+
+        <!-- Three CTA Buttons -->
+        <div class="flex flex-wrap items-center gap-gutter-md w-full sm:w-auto">
+          <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-accent dark:bg-dark-accent text-light-on-accent dark:text-dark-on-accent hover:bg-accent-hover transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-accent">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">View My Projects</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+          </a>
+
+          <button id="open-resume-modal" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline dark:border-dark-outline hover:border-light-accent dark:hover:border-dark-accent transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-accent">
+            <span class="material-symbols-outlined text-title-md text-light-accent dark:text-dark-accent" aria-hidden="true">description</span>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">Resume Summary</span>
+          </button>
+
+          <a href="https://wa.me/918778282738?text=Hello%20Krishnaramkumar%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded border border-light-outline dark:border-dark-outline bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface hover:border-light-accent dark:hover:border-dark-accent transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-accent">
+            <svg class="w-4 h-4 text-light-accent dark:text-dark-accent shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg">Let&#39;s Talk</span>
+          </a>
+        </div>
+
+        <!-- Statistics Strip -->
+        <div class="w-full pt-gutter-lg border-t border-light-outline dark:border-dark-outline grid grid-cols-2 sm:grid-cols-4 gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs sm:pr-gutter-md sm:border-r sm:border-light-outline sm:dark:border-dark-outline">
+            <span class="font-stat text-stat-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">15 Days</span>
+            <span class="font-body text-body-sm text-light-muted dark:text-dark-muted">Internship Experience</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs sm:pr-gutter-md sm:border-r sm:border-light-outline sm:dark:border-dark-outline">
+            <span class="font-stat text-stat-lg text-light-on-surface dark:text-dark-on-surface">B.Com</span>
+            <span class="font-body text-body-sm text-light-muted dark:text-dark-muted">Degree</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs sm:pr-gutter-md sm:border-r sm:border-light-outline sm:dark:border-dark-outline">
+            <span class="font-stat text-stat-lg text-light-accent dark:text-dark-accent tabular-nums">7+</span>
+            <span class="font-body text-body-sm text-light-muted dark:text-dark-muted">Core &amp; Soft Skills</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-stat text-stat-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">2027</span>
+            <span class="font-body text-body-sm text-light-muted dark:text-dark-muted">Expected Graduation</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Elegant Portrait Placeholder Frame -->
+      <div class="lg:col-span-5 flex justify-center lg:justify-end">
+        <div class="w-full max-w-sm rounded-xl bg-light-surface-container dark:bg-dark-surface-container border border-light-accent/40 dark:border-dark-accent/40 portrait-frame-glow p-gutter-md flex flex-col gap-gutter-md">
+          <!-- Studio Portrait Placeholder Canvas -->
+          <div class="relative aspect-[4/5] w-full rounded-lg bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline dark:border-dark-outline overflow-hidden flex flex-col items-center justify-center p-gutter-lg text-center">
+            <!-- Studio Corner Markers -->
+            <span class="absolute top-3 left-3 w-4 h-4 border-t-2 border-l-2 border-light-accent dark:border-dark-accent" aria-hidden="true"></span>
+            <span class="absolute top-3 right-3 w-4 h-4 border-t-2 border-r-2 border-light-accent dark:border-dark-accent" aria-hidden="true"></span>
+            <span class="absolute bottom-3 left-3 w-4 h-4 border-b-2 border-l-2 border-light-accent dark:border-dark-accent" aria-hidden="true"></span>
+            <span class="absolute bottom-3 right-3 w-4 h-4 border-b-2 border-r-2 border-light-accent dark:border-dark-accent" aria-hidden="true"></span>
+
+            <!-- Minimalist Monochrome Identity Monogram -->
+            <div class="w-24 h-24 rounded-full border border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface flex items-center justify-center mb-gutter-md">
+              <span class="font-display text-headline-lg text-light-on-surface dark:text-dark-on-surface tracking-tight">KB</span>
+            </div>
+            <p class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface mb-gutter-xs">Professional Portrait</p>
+            <p class="font-body text-body-sm text-light-muted dark:text-dark-muted max-w-[220px]">
+              Studio photograph placeholder — ready for monochrome headshot
+            </p>
+          </div>
+
+          <!-- Bottom Caption & Green Status Badge -->
+          <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+            <div class="flex flex-col min-w-0">
+              <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface truncate">KRISHNARAMKUMAR. B</span>
+              <span class="font-body text-body-sm text-light-muted dark:text-dark-muted">Sivakasi, Tamil Nadu, India</span>
+            </div>
+            <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-accent-container dark:bg-dark-accent-container border border-light-accent/40 dark:border-dark-accent/40 text-light-on-accent-container dark:text-dark-on-accent-container font-label text-label-sm uppercase shrink-0">
+              <span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent" aria-hidden="true"></span>
+              OPEN TO WORK
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / ABOUT SECTION -->
+    <section id="about" class="py-section-sm md:py-section-lg border-t border-light-outline dark:border-dark-outline reveal">
+      <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-accent dark:text-dark-accent">01 / ABOUT</span>
+        <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">A little about me.</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+        <!-- Left Card: Personal Introduction + Current Focus -->
+        <div class="lg:col-span-7 flex flex-col justify-between gap-gutter-lg p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline">
+          <div class="flex flex-col gap-gutter-md font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+            <p>
+              I&#39;m <strong class="font-semibold text-light-on-surface dark:text-dark-on-surface">Krishnaramkumar. B</strong>, currently pursuing B.Com Computer Applications at P. S. R. Arts and Science College, Sivakasi.
+            </p>
+            <p>
+              I have a foundation in accounting principles, journal entries, ledger posting, trial balance and financial statements.
+            </p>
+            <p>
+              I completed a 15-day internship at a Trader Company, where I gained practical exposure to a professional work environment and assisted with basic office and computer-related activities.
+            </p>
+            <p>
+              I believe in teamwork, communication, accuracy, responsibility and continuous learning.
+            </p>
+          </div>
+
+          <!-- Green Highlighted Status Card -->
+          <div class="p-gutter-md rounded-md bg-light-accent-container dark:bg-dark-accent-container border border-light-accent/50 dark:border-dark-accent/50 flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-2 h-2 rounded-full bg-light-accent dark:bg-dark-accent" aria-hidden="true"></span>
+              <span class="font-label text-label-sm uppercase text-light-on-accent-container dark:text-dark-on-accent-container">CURRENT FOCUS</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-accent-container dark:text-dark-on-accent-container">
+              Seeking entry-level opportunities to apply my computer, business and communication skills while developing professional experience.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right Column: Three Pillar Cards -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md justify-between">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline hover:border-light-accent dark:hover:border-dark-accent transition-colors duration-state-change flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-title-lg text-light-accent dark:text-dark-accent shrink-0 mt-0.5" aria-hidden="true">account_balance</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">BUSINESS KNOWLEDGE</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                Accounting fundamentals, business operations and documentation.
+              </p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline hover:border-light-accent dark:hover:border-dark-accent transition-colors duration-state-change flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-title-lg text-light-accent dark:text-dark-accent shrink-0 mt-0.5" aria-hidden="true">computer</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">DIGITAL SKILLS</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                MS Office, MS Word, MS Excel and computer applications.
+              </p>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline hover:border-light-accent dark:hover:border-dark-accent transition-colors duration-state-change flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-title-lg text-light-accent dark:text-dark-accent shrink-0 mt-0.5" aria-hidden="true">trending_up</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">PERSONAL DEVELOPMENT</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                Teamwork, communication, adaptability and quick learning.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / EXPERTISE (SKILLS & TECHNOLOGY STACK) -->
+    <section id="skills" class="py-section-sm md:py-section-lg border-t border-light-outline dark:border-dark-outline reveal">
+      <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-accent dark:text-dark-accent">02 / EXPERTISE</span>
+        <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">Tools &amp; capabilities.</h2>
+      </div>
+
+      <!-- Interactive Skill Tag Cloud -->
+      <div id="skill-tag-cloud" class="flex flex-wrap items-center gap-gutter-sm mb-gutter-xl" role="group" aria-label="Interactive Skill Tag Cloud">
+        <button type="button" data-skill-cat="office" class="skill-tag px-gutter-md py-gutter-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-body text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:border-light-accent dark:hover:border-dark-accent hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">MS Word</button>
+        <button type="button" data-skill-cat="office" class="skill-tag px-gutter-md py-gutter-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-body text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:border-light-accent dark:hover:border-dark-accent hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">MS Excel</button>
+        <button type="button" data-skill-cat="office" class="skill-tag px-gutter-md py-gutter-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-body text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:border-light-accent dark:hover:border-dark-accent hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">MS Office</button>
+        <button type="button" data-skill-cat="office" class="skill-tag px-gutter-md py-gutter-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-body text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:border-light-accent dark:hover:border-dark-accent hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Data Entry</button>
+        <button type="button" data-skill-cat="office" class="skill-tag px-gutter-md py-gutter-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-body text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:border-light-accent dark:hover:border-dark-accent hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Documentation</button>
+        <button type="button" data-skill-cat="office" class="skill-tag px-gutter-md py-gutter-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-body text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:border-light-accent dark:hover:border-dark-accent hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Basic Computer Applications</button>
+        <button type="button" data-skill-cat="accounting" class="skill-tag px-gutter-md py-gutter-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-body text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:border-light-accent dark:hover:border-dark-accent hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Accounting Fundamentals</button>
+        <button type="button" data-skill-cat="professional" class="skill-tag px-gutter-md py-gutter-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-body text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:border-light-accent dark:hover:border-dark-accent hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Problem Solving</button>
+        <button type="button" data-skill-cat="professional" class="skill-tag px-gutter-md py-gutter-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-body text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:border-light-accent dark:hover:border-dark-accent hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Communication</button>
+        <button type="button" data-skill-cat="professional" class="skill-tag px-gutter-md py-gutter-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-body text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:border-light-accent dark:hover:border-dark-accent hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Teamwork</button>
+        <button type="button" data-skill-cat="professional" class="skill-tag px-gutter-md py-gutter-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-body text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:border-light-accent dark:hover:border-dark-accent hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Quick Learning</button>
+        <button type="button" data-skill-cat="professional" class="skill-tag px-gutter-md py-gutter-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-body text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:border-light-accent dark:hover:border-dark-accent hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Time Management</button>
+        <button type="button" data-skill-cat="professional" class="skill-tag px-gutter-md py-gutter-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-body text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:border-light-accent dark:hover:border-dark-accent hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Adaptability</button>
+        <button type="button" data-skill-cat="professional" class="skill-tag px-gutter-md py-gutter-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline font-body text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:border-light-accent dark:hover:border-dark-accent hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">Positive Attitude</button>
+      </div>
+
+      <!-- Three Columns of Skill Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- CARD 1: OFFICE & PRODUCTIVITY -->
+        <article data-skill-card="office" class="skill-card h-full p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline transition-colors duration-state-change flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between border-b border-light-outline dark:border-dark-outline pb-gutter-sm">
+            <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">OFFICE &amp; PRODUCTIVITY</h3>
+            <span class="material-symbols-outlined text-title-lg text-light-accent dark:text-dark-accent" aria-hidden="true">desktop_windows</span>
+          </div>
+          <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Microsoft Word</li>
+            <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Microsoft Excel</li>
+            <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Microsoft Office</li>
+            <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Computer Applications</li>
+          </ul>
+        </article>
+
+        <!-- CARD 2: BUSINESS & ACCOUNTING -->
+        <article data-skill-card="accounting" class="skill-card h-full p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline transition-colors duration-state-change flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between border-b border-light-outline dark:border-dark-outline pb-gutter-sm">
+            <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">BUSINESS &amp; ACCOUNTING</h3>
+            <span class="material-symbols-outlined text-title-lg text-light-accent dark:text-dark-accent" aria-hidden="true">calculate</span>
+          </div>
+          <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Journal Entries</li>
+            <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Ledger Posting</li>
+            <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Trial Balance</li>
+            <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Financial Statements</li>
+            <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Trading Account</li>
+            <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Profit &amp; Loss Account</li>
+            <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Balance Sheet</li>
+          </ul>
+        </article>
+
+        <!-- CARD 3: PROFESSIONAL SKILLS -->
+        <article data-skill-card="professional" class="skill-card h-full p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline transition-colors duration-state-change flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between border-b border-light-outline dark:border-dark-outline pb-gutter-sm">
+            <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">PROFESSIONAL SKILLS</h3>
+            <span class="material-symbols-outlined text-title-lg text-light-accent dark:text-dark-accent" aria-hidden="true">handshake</span>
+          </div>
+          <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Communication</li>
+            <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Teamwork</li>
+            <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Quick Learning</li>
+            <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Time Management</li>
+            <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Problem Solving</li>
+            <li class="flex items-center gap-gutter-sm"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Adaptability</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 03 / INTERNSHIP EXPERIENCE -->
+    <section id="experience" class="py-section-sm md:py-section-lg border-t border-light-outline dark:border-dark-outline reveal">
+      <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-accent dark:text-dark-accent">03 / EXPERIENCE</span>
+        <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">Where I&#39;ve learned.</h2>
+      </div>
+
+      <!-- Vertical Professional Timeline -->
+      <div class="relative pl-gutter-lg md:pl-gutter-xl border-l border-light-outline dark:border-dark-outline ml-2">
+        <!-- Green Circular Progress Node -->
+        <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-light-surface dark:bg-dark-surface border-2 border-light-accent dark:border-dark-accent flex items-center justify-center" aria-hidden="true">
+          <span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>
+        </span>
+
+        <article class="p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline hover:border-light-accent dark:hover:border-dark-accent transition-colors duration-state-change flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="px-2.5 py-1 rounded-full bg-light-accent-container dark:bg-dark-accent-container text-light-on-accent-container dark:text-dark-on-accent-container font-label text-label-sm uppercase">Intern</span>
+              <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Trader Company</h3>
+            </div>
+            <span class="px-gutter-md py-1 rounded-full border border-light-outline dark:border-dark-outline font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">15-Day Internship</span>
+          </div>
+
+          <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-light-accent dark:text-dark-accent shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+              <span>Gained practical exposure to a professional work environment.</span>
+            </li>
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-light-accent dark:text-dark-accent shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+              <span>Assisted with basic office and computer-related activities.</span>
+            </li>
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-light-accent dark:text-dark-accent shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+              <span>Developed teamwork and communication skills.</span>
+            </li>
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-light-accent dark:text-dark-accent shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+              <span>Improved time-management abilities.</span>
+            </li>
+            <li class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md text-light-accent dark:text-dark-accent shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+              <span>Learned the importance of accuracy and workplace responsibility.</span>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- 04 / PROJECT PORTFOLIO -->
+    <section id="projects" class="py-section-sm md:py-section-lg border-t border-light-outline dark:border-dark-outline reveal">
+      <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-accent dark:text-dark-accent">04 / PROJECTS</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">Selected work.</h2>
+        </div>
+        <p class="font-body text-body-sm text-light-muted dark:text-dark-muted">
+          Academic &amp; practical showcase entries — click any card to flip for details.
+        </p>
+      </div>
+
+      <!-- 2x2 Project Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+
+        <!-- PROJECT 01 -->
+        <div class="flip-card flip-perspective cursor-pointer" tabindex="0" role="button" aria-label="Flip Business Analytics Dashboard project card">
+          <div class="flip-inner">
+            <!-- Front -->
+            <article class="flip-face absolute inset-0 p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline hover:border-light-accent dark:hover:border-dark-accent transition-colors duration-state-change flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-display text-title-md text-light-accent dark:text-dark-accent tabular-nums">PROJECT 01</span>
+                  <span class="px-2.5 py-0.5 rounded-full border border-light-outline dark:border-dark-outline font-label text-label-md text-light-muted dark:text-dark-muted">Academic Showcase</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Business Analytics Dashboard</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  A business analytics dashboard showcasing key performance indicators, business metrics, data visualisation and actionable insights.
+                </p>
+              </div>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap gap-gutter-xs">
+                  <span class="px-2.5 py-1 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline dark:border-dark-outline font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Excel</span>
+                  <span class="px-2.5 py-1 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline dark:border-dark-outline font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Data Analysis</span>
+                  <span class="px-2.5 py-1 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline dark:border-dark-outline font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Charts</span>
+                </div>
+                <div class="pt-gutter-sm border-t border-light-outline dark:border-dark-outline flex items-center justify-between font-label text-label-md text-light-accent dark:text-dark-accent">
+                  <span>Click card to inspect</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">flip</span>
+                </div>
+              </div>
+            </article>
+            <!-- Back -->
+            <article class="flip-face flip-back absolute inset-0 p-gutter-lg rounded-lg bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-accent dark:border-dark-accent flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-sm uppercase text-light-accent dark:text-dark-accent">PROJECT 01 DETAILS</span>
+                  <span class="font-label text-label-md text-light-muted dark:text-dark-muted">Period: Showcase Entry</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Business Analytics Dashboard</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  Focuses on structuring raw commercial datasets into executive KPI summaries, pivot tables, and visual trend charts for decision support.
+                </p>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline dark:border-dark-outline">
+                <span class="inline-flex items-center gap-1.5 font-label text-label-md text-light-muted dark:text-dark-muted">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">link</span>
+                  Live Demo URL (Placeholder)
+                </span>
+                <span class="font-label text-label-md text-light-accent dark:text-dark-accent">Flip back ↺</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- PROJECT 02 -->
+        <div class="flip-card flip-perspective cursor-pointer" tabindex="0" role="button" aria-label="Flip AI-Powered Customer Service Analysis project card">
+          <div class="flip-inner">
+            <!-- Front -->
+            <article class="flip-face absolute inset-0 p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline hover:border-light-accent dark:hover:border-dark-accent transition-colors duration-state-change flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-display text-title-md text-light-accent dark:text-dark-accent tabular-nums">PROJECT 02</span>
+                  <span class="px-2.5 py-0.5 rounded-full border border-light-outline dark:border-dark-outline font-label text-label-md text-light-muted dark:text-dark-muted">Academic Showcase</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">AI-Powered Customer Service Analysis</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  An academic project exploring customer service queries, response performance and customer satisfaction using sample business data.
+                </p>
+              </div>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap gap-gutter-xs">
+                  <span class="px-2.5 py-1 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline dark:border-dark-outline font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Python</span>
+                  <span class="px-2.5 py-1 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline dark:border-dark-outline font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Pandas</span>
+                  <span class="px-2.5 py-1 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline dark:border-dark-outline font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Data Visualisation</span>
+                </div>
+                <div class="pt-gutter-sm border-t border-light-outline dark:border-dark-outline flex items-center justify-between font-label text-label-md text-light-accent dark:text-dark-accent">
+                  <span>Click card to inspect</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">flip</span>
+                </div>
+              </div>
+            </article>
+            <!-- Back -->
+            <article class="flip-face flip-back absolute inset-0 p-gutter-lg rounded-lg bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-accent dark:border-dark-accent flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-sm uppercase text-light-accent dark:text-dark-accent">PROJECT 02 DETAILS</span>
+                  <span class="font-label text-label-md text-light-muted dark:text-dark-muted">Period: Showcase Entry</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">AI-Powered Customer Service Analysis</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  Examines ticket resolution times, recurring query categories, and satisfaction patterns using Pandas data frames and visual reporting.
+                </p>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline dark:border-dark-outline">
+                <span class="inline-flex items-center gap-1.5 font-label text-label-md text-light-muted dark:text-dark-muted">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">link</span>
+                  Live Demo URL (Placeholder)
+                </span>
+                <span class="font-label text-label-md text-light-accent dark:text-dark-accent">Flip back ↺</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- PROJECT 03 -->
+        <div class="flip-card flip-perspective cursor-pointer" tabindex="0" role="button" aria-label="Flip E-commerce GA4 Migration project card">
+          <div class="flip-inner">
+            <!-- Front -->
+            <article class="flip-face absolute inset-0 p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline hover:border-light-accent dark:hover:border-dark-accent transition-colors duration-state-change flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-display text-title-md text-light-accent dark:text-dark-accent tabular-nums">PROJECT 03</span>
+                  <span class="px-2.5 py-0.5 rounded-full border border-light-outline dark:border-dark-outline font-label text-label-md text-light-muted dark:text-dark-muted">Academic Showcase</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">E-commerce GA4 Migration &amp; Enhanced Conversion Tracking</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  An academic case study exploring Google Analytics 4 migration, e-commerce event tracking, conversion measurement and reporting.
+                </p>
+              </div>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap gap-gutter-xs">
+                  <span class="px-2.5 py-1 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline dark:border-dark-outline font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">GA4</span>
+                  <span class="px-2.5 py-1 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline dark:border-dark-outline font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Google Tag Manager</span>
+                  <span class="px-2.5 py-1 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline dark:border-dark-outline font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Analytics</span>
+                </div>
+                <div class="pt-gutter-sm border-t border-light-outline dark:border-dark-outline flex items-center justify-between font-label text-label-md text-light-accent dark:text-dark-accent">
+                  <span>Click card to inspect</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">flip</span>
+                </div>
+              </div>
+            </article>
+            <!-- Back -->
+            <article class="flip-face flip-back absolute inset-0 p-gutter-lg rounded-lg bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-accent dark:border-dark-accent flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-sm uppercase text-light-accent dark:text-dark-accent">PROJECT 03 DETAILS</span>
+                  <span class="font-label text-label-md text-light-muted dark:text-dark-muted">Period: Showcase Entry</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">E-commerce GA4 Migration &amp; Enhanced Conversion Tracking</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  Maps checkout funnel events, tag triggers, and conversion attribution schemas to document clean e-commerce measurement workflows.
+                </p>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline dark:border-dark-outline">
+                <span class="inline-flex items-center gap-1.5 font-label text-label-md text-light-muted dark:text-dark-muted">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">link</span>
+                  Live Demo URL (Placeholder)
+                </span>
+                <span class="font-label text-label-md text-light-accent dark:text-dark-accent">Flip back ↺</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- PROJECT 04 -->
+        <div class="flip-card flip-perspective cursor-pointer" tabindex="0" role="button" aria-label="Flip Office Productivity &amp; Documentation project card">
+          <div class="flip-inner">
+            <!-- Front -->
+            <article class="flip-face absolute inset-0 p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline hover:border-light-accent dark:hover:border-dark-accent transition-colors duration-state-change flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-display text-title-md text-light-accent dark:text-dark-accent tabular-nums">PROJECT 04</span>
+                  <span class="px-2.5 py-0.5 rounded-full border border-light-outline dark:border-dark-outline font-label text-label-md text-light-muted dark:text-dark-muted">Academic Showcase</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Office Productivity &amp; Documentation</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  A practical showcase of spreadsheet management, office documentation and organised data-entry workflows.
+                </p>
+              </div>
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex flex-wrap gap-gutter-xs">
+                  <span class="px-2.5 py-1 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline dark:border-dark-outline font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">MS Excel</span>
+                  <span class="px-2.5 py-1 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline dark:border-dark-outline font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">MS Word</span>
+                  <span class="px-2.5 py-1 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline dark:border-dark-outline font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Documentation</span>
+                </div>
+                <div class="pt-gutter-sm border-t border-light-outline dark:border-dark-outline flex items-center justify-between font-label text-label-md text-light-accent dark:text-dark-accent">
+                  <span>Click card to inspect</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">flip</span>
+                </div>
+              </div>
+            </article>
+            <!-- Back -->
+            <article class="flip-face flip-back absolute inset-0 p-gutter-lg rounded-lg bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-accent dark:border-dark-accent flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-sm uppercase text-light-accent dark:text-dark-accent">PROJECT 04 DETAILS</span>
+                  <span class="font-label text-label-md text-light-muted dark:text-dark-muted">Period: Showcase Entry</span>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Office Productivity &amp; Documentation</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  Demonstrates structured business letters, formatted reports, Excel ledger sheets, and accurate data-entry templates for daily operations.
+                </p>
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline dark:border-dark-outline">
+                <span class="inline-flex items-center gap-1.5 font-label text-label-md text-light-muted dark:text-dark-muted">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">link</span>
+                  Live Demo URL (Placeholder)
+                </span>
+                <span class="font-label text-label-md text-light-accent dark:text-dark-accent">Flip back ↺</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 05 / EDUCATION & PERSONAL INFORMATION -->
+    <section id="education" class="py-section-sm md:py-section-lg border-t border-light-outline dark:border-dark-outline reveal">
+      <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-accent dark:text-dark-accent">05 / EDUCATION</span>
+        <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">Education &amp; learning.</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+        <!-- Left: Academic Timeline -->
+        <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+          <article class="p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline hover:border-light-accent dark:hover:border-dark-accent transition-colors duration-state-change flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm uppercase text-light-accent dark:text-dark-accent">EDUCATION 01</span>
+              <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">B.Com Computer Applications</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">P. S. R. Arts and Science College, Sivakasi</p>
+            </div>
+            <span class="self-start sm:self-center px-gutter-md py-1 rounded-full bg-light-accent-container dark:bg-dark-accent-container text-light-on-accent-container dark:text-dark-on-accent-container font-label text-label-md tabular-nums shrink-0">2027 (Expected)</span>
+          </article>
+
+          <article class="p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline hover:border-light-accent dark:hover:border-dark-accent transition-colors duration-state-change flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm uppercase text-light-muted dark:text-dark-muted">EDUCATION 02</span>
+              <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Higher Secondary (Class XII)</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Safire Matriculation Higher Secondary School</p>
+            </div>
+            <span class="self-start sm:self-center px-gutter-md py-1 rounded-full border border-light-outline dark:border-dark-outline text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md tabular-nums shrink-0">2024</span>
+          </article>
+
+          <article class="p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline hover:border-light-accent dark:hover:border-dark-accent transition-colors duration-state-change flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm uppercase text-light-muted dark:text-dark-muted">EDUCATION 03</span>
+              <h3 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">SSLC (Class X)</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Safire Matriculation Higher Secondary School</p>
+            </div>
+            <span class="self-start sm:self-center px-gutter-md py-1 rounded-full border border-light-outline dark:border-dark-outline text-light-on-surface-variant dark:text-dark-on-surface-variant font-label text-label-md tabular-nums shrink-0">2022</span>
+          </article>
+        </div>
+
+        <!-- Right: Accounting Fundamentals + Personal Information Card -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-md">
+          <!-- Accounting Fundamentals Card -->
+          <article class="p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-light-outline dark:border-dark-outline pb-gutter-sm">
+              <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">ACCOUNTING FUNDAMENTALS</h3>
+              <span class="material-symbols-outlined text-title-lg text-light-accent dark:text-dark-accent" aria-hidden="true">menu_book</span>
+            </div>
+            <div class="grid grid-cols-2 gap-gutter-sm font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              <span class="flex items-center gap-gutter-xs"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Journal Entries</span>
+              <span class="flex items-center gap-gutter-xs"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Ledger Posting</span>
+              <span class="flex items-center gap-gutter-xs"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Trial Balance</span>
+              <span class="flex items-center gap-gutter-xs"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Trading Account</span>
+              <span class="flex items-center gap-gutter-xs"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Profit &amp; Loss Account</span>
+              <span class="flex items-center gap-gutter-xs"><span class="w-1.5 h-1.5 rounded-full bg-light-accent dark:bg-dark-accent"></span>Balance Sheet</span>
+            </div>
+          </article>
+
+          <!-- Compact Personal Information Card -->
+          <article class="p-gutter-lg rounded-lg bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline dark:border-dark-outline flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-light-outline dark:border-dark-outline pb-gutter-sm">
+              <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">PERSONAL INFORMATION</h3>
+              <span class="material-symbols-outlined text-title-lg text-light-accent dark:text-dark-accent" aria-hidden="true">badge</span>
+            </div>
+            <dl class="grid grid-cols-1 gap-gutter-sm font-body text-body-sm">
+              <div class="flex justify-between gap-gutter-md">
+                <dt class="text-light-muted dark:text-dark-muted">Name</dt>
+                <dd class="font-medium text-light-on-surface dark:text-dark-on-surface text-right">Krishnaramkumar. B</dd>
+              </div>
+              <div class="flex justify-between gap-gutter-md">
+                <dt class="text-light-muted dark:text-dark-muted">Location</dt>
+                <dd class="font-medium text-light-on-surface dark:text-dark-on-surface text-right">Sivakasi, Tamil Nadu, India</dd>
+              </div>
+              <div class="flex justify-between gap-gutter-md">
+                <dt class="text-light-muted dark:text-dark-muted">Nationality</dt>
+                <dd class="font-medium text-light-on-surface dark:text-dark-on-surface text-right">Indian</dd>
+              </div>
+              <div class="flex justify-between gap-gutter-md">
+                <dt class="text-light-muted dark:text-dark-muted">Languages</dt>
+                <dd class="font-medium text-light-on-surface dark:text-dark-on-surface text-right">Tamil and English</dd>
+              </div>
+              <div class="flex justify-between gap-gutter-md">
+                <dt class="text-light-muted dark:text-dark-muted">Professional Status</dt>
+                <dd class="font-medium text-light-accent dark:text-dark-accent text-right">Open to Opportunities</dd>
+              </div>
+              <div class="flex justify-between gap-gutter-md">
+                <dt class="text-light-muted dark:text-dark-muted">Education</dt>
+                <dd class="font-medium text-light-on-surface dark:text-dark-on-surface text-right">B.Com Computer Applications</dd>
+              </div>
+              <div class="flex justify-between gap-gutter-md">
+                <dt class="text-light-muted dark:text-dark-muted">Graduation</dt>
+                <dd class="font-medium text-light-on-surface dark:text-dark-on-surface text-right tabular-nums">2027 (Expected)</dd>
+              </div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / CONTACT SECTION -->
+    <section id="contact" class="py-section-sm md:py-section-lg border-t border-light-outline dark:border-dark-outline reveal">
+      <div class="flex flex-col gap-gutter-sm mb-gutter-xl">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-accent dark:text-dark-accent">06 / CONTACT</span>
+        <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">Let&#39;s connect.</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+        <!-- LEFT: CONTACT FORM -->
+        <div class="lg:col-span-7 p-gutter-lg rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline">
+          <form id="whatsapp-contact-form" class="flex flex-col gap-gutter-md" novalidate>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs w-full">
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Full Name <span class="text-light-accent dark:text-dark-accent">*</span></span>
+                <input id="contact-name" name="name" type="text" required placeholder="Enter your full name" class="w-full px-gutter-md py-2.5 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface placeholder:text-light-muted dark:placeholder:text-dark-muted focus:border-light-accent dark:focus:border-dark-accent focus:ring-1 focus:ring-light-accent dark:focus:ring-dark-accent transition-colors duration-state-change">
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs w-full">
+                <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Email Address <span class="text-light-accent dark:text-dark-accent">*</span></span>
+                <input id="contact-email" name="email" type="email" required placeholder="you@company.com" class="w-full px-gutter-md py-2.5 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface placeholder:text-light-muted dark:placeholder:text-dark-muted focus:border-light-accent dark:focus:border-dark-accent focus:ring-1 focus:ring-light-accent dark:focus:ring-dark-accent transition-colors duration-state-change">
+              </label>
+            </div>
+
+            <label data-component-id="input-field-subject" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs w-full">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Subject <span class="text-light-accent dark:text-dark-accent">*</span></span>
+              <input id="contact-subject" name="subject" type="text" required placeholder="Internship / Entry-Level Opportunity" class="w-full px-gutter-md py-2.5 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface placeholder:text-light-muted dark:placeholder:text-dark-muted focus:border-light-accent dark:focus:border-dark-accent focus:ring-1 focus:ring-light-accent dark:focus:ring-dark-accent transition-colors duration-state-change">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs w-full">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Message <span class="text-light-accent dark:text-dark-accent">*</span></span>
+              <textarea id="contact-message" name="message" rows="4" required placeholder="Write your message here..." class="w-full px-gutter-md py-2.5 rounded bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface placeholder:text-light-muted dark:placeholder:text-dark-muted focus:border-light-accent dark:focus:border-dark-accent focus:ring-1 focus:ring-light-accent dark:focus:ring-dark-accent transition-colors duration-state-change"></textarea>
+            </label>
+
+            <p id="form-feedback" class="hidden font-body text-body-sm text-light-accent dark:text-dark-accent" role="status"></p>
+
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-3 rounded bg-light-accent dark:bg-dark-accent text-light-on-accent dark:text-dark-on-accent hover:bg-accent-hover transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-accent">
+              <span data-design-text-token="label-md" class="font-body text-label-md uppercase">SUBMIT &amp; REDIRECT TO WHATSAPP</span>
+              <span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true">arrow_outward</span>
+            </button>
+
+            <p class="font-body text-body-sm text-light-muted dark:text-dark-muted text-center">
+              Your message will be prepared in WhatsApp for you to review and send.
+            </p>
+          </form>
+        </div>
+
+        <!-- RIGHT: DIRECT CONTACT DETAILS -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-sm">
+          <a href="https://wa.me/918778282738" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="p-gutter-md rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline hover:border-light-accent dark:hover:border-dark-accent transition-colors duration-state-change flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-title-lg text-light-accent dark:text-dark-accent shrink-0" aria-hidden="true">call</span>
+            <div class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-muted dark:text-dark-muted">PHONE / WHATSAPP</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md font-medium text-light-on-surface dark:text-dark-on-surface tabular-nums">+91 87782 82738</span>
+            </div>
+          </a>
+
+          <a href="mailto:riodark420@gmail.com" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="p-gutter-md rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline hover:border-light-accent dark:hover:border-dark-accent transition-colors duration-state-change flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-title-lg text-light-accent dark:text-dark-accent shrink-0" aria-hidden="true">mail</span>
+            <div class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-muted dark:text-dark-muted">EMAIL</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md font-medium text-light-on-surface dark:text-dark-on-surface">riodark420@gmail.com</span>
+            </div>
+          </a>
+
+          <div class="p-gutter-md rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-title-lg text-light-accent dark:text-dark-accent shrink-0" aria-hidden="true">location_on</span>
+            <div class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-muted dark:text-dark-muted">LOCATION</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md font-medium text-light-on-surface dark:text-dark-on-surface">Sivakasi, Tamil Nadu, India</span>
+            </div>
+          </div>
+
+          <div class="p-gutter-md rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-title-lg text-light-accent dark:text-dark-accent shrink-0" aria-hidden="true">work</span>
+            <div class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-muted dark:text-dark-muted">LINKEDIN</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-muted dark:text-dark-muted">Add profile URL placeholder</span>
+            </div>
+          </div>
+
+          <div class="p-gutter-md rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-title-lg text-light-accent dark:text-dark-accent shrink-0" aria-hidden="true">code</span>
+            <div class="flex flex-col">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-muted dark:text-dark-muted">GITHUB</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-light-muted dark:text-dark-muted">Add profile URL placeholder</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-light-outline dark:border-dark-outline bg-light-surface dark:bg-dark-surface">
+    <div class="max-w-6xl mx-auto px-page-margin md:px-gutter-xl py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+      <p class="font-body text-body-sm text-light-muted dark:text-dark-muted text-center sm:text-left">
+        © 2026 KRISHNARAMKUMAR. B. All Rights Reserved.
+      </p>
+      <nav aria-label="Footer Navigation" class="flex flex-wrap items-center gap-gutter-lg font-body text-body-sm">
+        <a href="#about" class="text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-accent dark:hover:text-dark-accent transition-colors">About</a>
+        <a href="#projects" class="text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-accent dark:hover:text-dark-accent transition-colors">Projects</a>
+        <a href="#contact" class="text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-accent dark:hover:text-dark-accent transition-colors">Contact</a>
+        <a href="#hero" class="font-medium text-light-accent dark:text-dark-accent hover:underline">Back to Top ↑</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- RESUME SUMMARY MODAL -->
+  <div id="resume-modal" hidden class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-dark-surface/80 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+    <div class="w-full max-w-lg rounded-xl bg-light-surface dark:bg-dark-surface-container border border-light-outline dark:border-dark-outline p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between border-b border-light-outline dark:border-dark-outline pb-gutter-sm">
+        <div>
+          <span class="font-label text-label-sm uppercase text-light-accent dark:text-dark-accent">RESUME SUMMARY</span>
+          <h3 id="resume-modal-title" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">KRISHNARAMKUMAR. B</h3>
+        </div>
+        <button id="close-resume-modal" type="button" aria-label="Close resume summary" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface hover:border-light-accent dark:hover:border-dark-accent">
+          <span class="material-symbols-outlined text-title-md">close</span>
+        </button>
+      </div>
+      <div class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+        <p><strong class="text-light-on-surface dark:text-dark-on-surface">Education:</strong> B.Com Computer Applications at P. S. R. Arts and Science College, Sivakasi (Expected 2027).</p>
+        <p><strong class="text-light-on-surface dark:text-dark-on-surface">Internship:</strong> 15-Day Internship at Trader Company — office operations, computer-related activities, accuracy, and teamwork.</p>
+        <p><strong class="text-light-on-surface dark:text-dark-on-surface">Core Competencies:</strong> MS Word, MS Excel, MS Office, Journal Entries, Ledger Posting, Trial Balance, Financial Statements, Communication, and Time Management.</p>
+        <p><strong class="text-light-on-surface dark:text-dark-on-surface">Languages &amp; Location:</strong> Tamil &amp; English • Sivakasi, Tamil Nadu, India.</p>
+      </div>
+      <div class="pt-gutter-sm border-t border-light-outline dark:border-dark-outline flex justify-end gap-gutter-sm">
+        <a href="#contact" id="resume-contact-link" class="inline-flex items-center justify-center px-gutter-md py-2 rounded bg-light-accent dark:bg-dark-accent text-light-on-accent dark:text-dark-on-accent hover:bg-accent-hover font-body text-label-lg">Get in Touch</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const themeToggle = document.getElementById('theme-toggle');
+      const themeIcon = document.getElementById('theme-icon');
+
+      function applyTheme(theme) {
+        if (theme === 'light') {
+          root.classList.remove('dark');
+          if (themeIcon) themeIcon.textContent = 'dark_mode';
+        } else {
+          root.classList.add('dark');
+          if (themeIcon) themeIcon.textContent = 'light_mode';
+        }
+      }
+
+      try {
+        const saved = localStorage.getItem('krk-theme');
+        if (saved === 'light' || saved === 'dark') {
+          applyTheme(saved);
+        }
+      } catch (e) {}
+
+      if (themeToggle) {
+        themeToggle.addEventListener('click', function () {
+          const next = root.classList.contains('dark') ? 'light' : 'dark';
+          applyTheme(next);
+          try {
+            localStorage.setItem('krk-theme', next);
+          } catch (e) {}
+        });
+      }
+
+      // Mobile Menu Toggle
+      const mobileToggle = document.getElementById('mobile-menu-toggle');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const mobileIcon = document.getElementById('mobile-menu-icon');
+      if (mobileToggle && mobileMenu) {
+        mobileToggle.addEventListener('click', function () {
+          const isHidden = mobileMenu.hasAttribute('hidden');
+          if (isHidden) {
+            mobileMenu.removeAttribute('hidden');
+            mobileToggle.setAttribute('aria-expanded', 'true');
+            if (mobileIcon) mobileIcon.textContent = 'close';
+          } else {
+            mobileMenu.setAttribute('hidden', '');
+            mobileToggle.setAttribute('aria-expanded', 'false');
+            if (mobileIcon) mobileIcon.textContent = 'menu';
+          }
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            mobileMenu.setAttribute('hidden', '');
+            mobileToggle.setAttribute('aria-expanded', 'false');
+            if (mobileIcon) mobileIcon.textContent = 'menu';
+          });
+        });
+      }
+
+      // Terminal-style typing subtitle rotation
+      const phrases = [
+        'Aspiring Business Professional',
+        'Technology Enthusiast',
+        'Future Business Analyst'
+      ];
+      const desktopRotator = document.getElementById('terminal-rotator');
+      const mobileRotator = document.getElementById('terminal-rotator-mobile');
+      let phraseIdx = 0;
+      let charIdx = phrases[0].length;
+      let deleting = false;
+
+      function tickTerminal() {
+        const current = phrases[phraseIdx];
+        if (!deleting) {
+          charIdx++;
+          if (charIdx > current.length) {
+            deleting = true;
+            setTimeout(tickTerminal, 1800);
+            return;
+          }
+        } else {
+          charIdx--;
+          if (charIdx === 0) {
+            deleting = false;
+            phraseIdx = (phraseIdx + 1) % phrases.length;
+          }
+        }
+        const text = phrases[phraseIdx].slice(0, charIdx);
+        if (desktopRotator) desktopRotator.textContent = text;
+        if (mobileRotator) mobileRotator.textContent = text;
+        setTimeout(tickTerminal, deleting ? 35 : 65);
+      }
+      setTimeout(tickTerminal, 1800);
+
+      // Interactive Skill Tag Cloud Highlighting
+      const skillTags = document.querySelectorAll('.skill-tag');
+      const skillCards = document.querySelectorAll('.skill-card');
+      skillTags.forEach(function (tag) {
+        tag.addEventListener('click', function () {
+          const cat = tag.getAttribute('data-skill-cat');
+          const alreadyActive = tag.classList.contains('border-light-accent');
+          skillTags.forEach(function (t) {
+            t.classList.remove('border-light-accent', 'dark:border-dark-accent', 'text-light-accent', 'dark:text-dark-accent');
+          });
+          skillCards.forEach(function (c) {
+            c.classList.remove('border-light-accent', 'dark:border-dark-accent');
+          });
+          if (!alreadyActive) {
+            tag.classList.add('border-light-accent', 'dark:border-dark-accent', 'text-light-accent', 'dark:text-dark-accent');
+            skillCards.forEach(function (c) {
+              if (c.getAttribute('data-skill-card') === cat) {
+                c.classList.add('border-light-accent', 'dark:border-dark-accent');
+              }
+            });
+          }
+        });
+      });
+
+      // Project Flip Cards
+      document.querySelectorAll('.flip-card').forEach(function (card) {
+        card.addEventListener('click', function () {
+          card.classList.toggle('is-flipped');
+        });
+        card.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            card.classList.toggle('is-flipped');
+          }
+        });
+      });
+
+      // Resume Summary Modal
+      const openResumeBtn = document.getElementById('open-resume-modal');
+      const closeResumeBtn = document.getElementById('close-resume-modal');
+      const resumeModal = document.getElementById('resume-modal');
+      const resumeContactLink = document.getElementById('resume-contact-link');
+      if (openResumeBtn && resumeModal) {
+        openResumeBtn.addEventListener('click', function () {
+          resumeModal.removeAttribute('hidden');
+        });
+      }
+      if (closeResumeBtn && resumeModal) {
+        closeResumeBtn.addEventListener('click', function () {
+          resumeModal.setAttribute('hidden', '');
+        });
+      }
+      if (resumeContactLink && resumeModal) {
+        resumeContactLink.addEventListener('click', function () {
+          resumeModal.setAttribute('hidden', '');
+        });
+      }
+      if (resumeModal) {
+        resumeModal.addEventListener('click', function (e) {
+          if (e.target === resumeModal) resumeModal.setAttribute('hidden', '');
+        });
+      }
+
+      // Active Section Indicator & Scroll Reveal
+      const navLinks = document.querySelectorAll('.nav-link');
+      const sections = document.querySelectorAll('main section[id]');
+      if ('IntersectionObserver' in window) {
+        const navObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              const id = entry.target.getAttribute('id');
+              navLinks.forEach(function (link) {
+                link.classList.toggle('is-active', link.getAttribute('href') === '#' + id);
+              });
+            }
+          });
+        }, { rootMargin: '-40% 0px -55% 0px' });
+        sections.forEach(function (sec) { navObserver.observe(sec); });
+
+        const revealObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+        document.querySelectorAll('.reveal').forEach(function (el) {
+          revealObserver.observe(el);
+        });
+      } else {
+        document.querySelectorAll('.reveal').forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
+
+      // WhatsApp Contact Form Integration
+      const contactForm = document.getElementById('whatsapp-contact-form');
+      const feedbackEl = document.getElementById('form-feedback');
+      if (contactForm) {
+        contactForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const name = document.getElementById('contact-name').value.trim();
+          const email = document.getElementById('contact-email').value.trim();
+          const subject = document.getElementById('contact-subject').value.trim();
+          const message = document.getElementById('contact-message').value.trim();
+
+          if (!name || !email || !subject || !message) {
+            if (feedbackEl) {
+              feedbackEl.textContent = 'Please fill in all required fields before submitting.';
+              feedbackEl.classList.remove('hidden');
+            }
+            return;
+          }
+
+          const formatted = [
+            'Hello Krishnaramkumar,',
+            '',
+            'Name: ' + name,
+            'Email: ' + email,
+            'Subject: ' + subject,
+            'Message: ' + message
+          ].join('\n');
+
+          const waUrl = 'https://wa.me/918778282738?text=' + encodeURIComponent(formatted);
+          if (feedbackEl) {
+            feedbackEl.textContent = 'Opening WhatsApp with your prepared message...';
+            feedbackEl.classList.remove('hidden');
+          }
+          window.open(waUrl, '_blank', 'noopener,noreferrer');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

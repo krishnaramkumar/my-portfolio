@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+*.log
+stitch_krishnaramkumar_premium_portfolio_website.zip
